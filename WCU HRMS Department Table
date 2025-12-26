@@ -1,0 +1,13 @@
+/*========================================
+WCU HR Management system
+========================================== */
+
+
+/* ---------- Department Head Table ---------- */
+CREATE TABLE DepartmentHead (
+    dept_head_id INT PRIMARY KEY,
+    employee_id INT UNIQUE,
+    department VARCHAR(50) NOT NULL,
+    FOREIGN KEY (employee_id) REFERENCES Employee(employee_id)
+);
+select * from Employee
